@@ -100,7 +100,7 @@ The Service collects and uses personal information for the following purposes:
 
    Until the information listed above is deleted, a page that its owner deleted can be restored by that owner. A page closed by the Service cannot be restored by its owner. A page cannot be restored if there is another official page for the same group or individual. A restored page is treated as not having been closed, and if it is closed again, that date is treated as the date the page was closed.
 
-   The owner of an official page can step down as its owner while the page is not on a paid plan. When the owner steps down, the Service stops publishing the page's notice under the Act on Specified Commercial Transactions. The page remains as a page without an owner.
+   The owner of an official page can step down as its owner when the page is not on a paid plan and has no tickets on sale and no unfinished ticket procedures (such as pending orders, refunds or payouts of sales). When the owner steps down, the Service stops publishing the page's notice under the Act on Specified Commercial Transactions and stops sending inquiries to the page and notifications for the Organizer to that owner. The page remains as a page without an owner. Notwithstanding paragraph 7, the information listed above for a page without an owner is promptly deleted once one year has passed since the latest of the date the owner stepped down and the dates of all events on the page (or their last day, if an event spans several days).
 
 ## Article 7 (Management of Personal Information)
 
