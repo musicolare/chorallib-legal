@@ -15,6 +15,6 @@ The Japanese version is authoritative. The English version is a translation for 
 
 Each revision is a single commit, tagged with its effective date (`YYYY-MM-DD`).
 
-- All revisions: [tags](https://github.com/chorkaichan/chorallib-legal/tags)
-- Changes between two versions: `https://github.com/chorkaichan/chorallib-legal/compare/<previous>...<effective-date>`
+- All revisions: [tags](https://github.com/musicolare/chorallib-legal/tags)
+- Changes between two versions: `https://github.com/musicolare/chorallib-legal/compare/<previous>...<effective-date>`
 - Upcoming revisions are published as pull requests before their effective date.
